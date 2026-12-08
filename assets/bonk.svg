@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="180" viewBox="0 0 160 60" role="img" aria-labelledby="t" shape-rendering="crispEdges">
+<title id="t">Рыжий кот чинит интернет ударом лапы</title>
+<style>
+.paw{animation:bonk 4s steps(1,end) infinite}.red{animation:red 4s steps(1,end) infinite}.green,.wifi{animation:online 4s steps(1,end) infinite}.spark{animation:hit 4s steps(1,end) infinite}.eye{animation:blink 4s steps(1,end) infinite}
+@keyframes bonk{0%,76%{transform:translate(0,0)}52%{transform:translate(2px,-5px)}62%,67%{transform:translate(10px,1px)}}
+@keyframes red{0%,28%,50%{opacity:1}16%,39%,62%,100%{opacity:0}}
+@keyframes online{0%,61%{opacity:0}62%,100%{opacity:1}}
+@keyframes hit{0%,71%{opacity:0}62%{opacity:1}}
+@keyframes blink{0%,85%,95%{opacity:1}90%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.paw,.red,.green,.wifi,.eye,.spark{animation:none}.red,.spark{opacity:0}}
+</style>
+<rect x="0" y="0" width="160" height="60" rx="4" fill="#202030"/>
+<path fill="#3d3949" d="M9 47h142v2H9z"/>
+<!-- tail, body and ears -->
+<path fill="#d88848" d="M39 44H28v-3h-5v-5h-3v-9h4v8h4v4h11z"/>
+<path fill="#ffc384" d="M20 27h4v5h-4z"/>
+<path fill="#efa25c" d="M34 47V33h4V23h3V11h4v3h4v3h10v-3h4v-3h4v19h-3v17z"/>
+<path fill="#ed9290" d="M43 15h2v3h3v2h-5zm19 3h2v-3h1v6h-5v-3z"/>
+<path fill="#c77943" d="M51 17h3v6h-3zm5 0h2v4h-2zM34 35h7v3h-7zm0 6h5v2h-5z"/>
+<path fill="#ffe0b5" d="M49 28h15v5h-4v4h-9v-4h-2zM38 44h7v3h-7zm14-1h8v4h-8z"/>
+<path class="eye" fill="#342a32" d="M50 25h3v3h-3zm12-1h3v3h-3z"/>
+<path fill="#633c3e" d="M57 29h3v2h-3z"/>
+<!-- router -->
+<path fill="#a7adcf" d="M80 33V19h2v14zm29 0V16h2v17z"/>
+<path fill="#676c91" d="M76 33h39v3h3v9H75V36h1z"/>
+<path fill="#a9afcf" d="M78 32h35v3H78z"/>
+<path fill="#44455e" d="M77 45h5v2h-5zm33 0h5v2h-5z"/>
+<path fill="#343649" d="M81 39h3v2h-3zm6 0h3v2h-3zm6 0h3v2h-3z"/>
+<rect class="red" x="81" y="39" width="3" height="2" fill="#ff716f"/>
+<path class="green" fill="#8ee2b5" d="M81 39h3v2h-3zm6 0h3v2h-3zm6 0h3v2h-3z"/>
+<path class="wifi" fill="none" stroke="#8ee2b5" stroke-width="2" d="M118 16l3-3h8l3 3m-11 3 2-2h4l2 2m-5 2h2"/>
+<path class="paw" fill="#efa25c" d="M60 32h5v-2h5v4h-3v2h-7z"/>
+<path class="spark" fill="#ffd782" d="M74 20h2v5h-2zm-7 2h2v2h2v2h-2v-2h-2zm13 2h2v2h-2v2h-2v-2h2z"/>
+</svg>
